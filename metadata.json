@@ -1,0 +1,6 @@
+{
+  "name": "Daily GK Master",
+  "description": "A mobile-first blue and white General Knowledge quiz dashboard featuring a 50-question Daily Quiz with a 15-second timer, detailed explanations, 8 GK categories, Midnight IST resets, history, leaderboard, profile, and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
